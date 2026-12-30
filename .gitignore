@@ -1,0 +1,36 @@
+# --- секреты ---
+.env
+
+# --- рантайм OTTER ---
+.otter.log
+.otter.log.1
+.otter_backups/
+.otter_state.md
+history.json
+.voice_tmp/
+chat_*.json
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# --- сборка ---
+build/
+dist/
+*.spec.bak
+
+# --- модели whisper (скачиваются при первом запуске) ---
+models/
+
+# --- xray / vpn ---
+xray/
+
+# --- прочее ---
+models--*/
+*.lnk
+Thumbs.db

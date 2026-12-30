@@ -1,0 +1,11 @@
+python-dotenv
+requests
+pillow
+opencv-python
+sounddevice
+soundfile
+numpy
+faster-whisper
+ctranslate2
+playwright
+pyinstaller
